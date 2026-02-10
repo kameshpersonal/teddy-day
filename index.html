@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Teddy Day 💙</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #89f7fe, #66a6ff);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+        text-align: center;
+        color: #ffffff;
+    }
+
+    /* Floating hearts */
+    .heart {
+        position: absolute;
+        color: #b3e5ff;
+        font-size: 20px;
+        animation: floatUp 8s linear infinite;
+        opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+        0% {
+            transform: translateY(100vh) scale(0.8);
+            opacity: 0;
+        }
+        50% {
+            opacity: 0.8;
+        }
+        100% {
+            transform: translateY(-10vh) scale(1.2);
+            opacity: 0;
+        }
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.18);
+        backdrop-filter: blur(10px);
+        padding: 45px;
+        border-radius: 25px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+        max-width: 430px;
+        animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    h1 {
+        font-size: 2.6em;
+        margin-bottom: 10px;
+        text-shadow: 0 0 15px rgba(179,229,255,0.8);
+    }
+
+    .teddy {
+        font-size: 85px;
+        margin: 20px 0;
+        animation: heartbeat 2s infinite;
+    }
+
+    @keyframes heartbeat {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.1);
+        }
+    }
+
+    p {
+        font-size: 1.2em;
+        line-height: 1.7;
+    }
+
+    .love {
+        margin-top: 25px;
+        font-style: italic;
+        font-size: 1.15em;
+        color: #e3f4ff;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<span class="heart" style="left: 10%; animation-delay: 0s;">💙</span>
+<span class="heart" style="left: 30%; animation-delay: 2s;">💙</span>
+<span class="heart" style="left: 50%; animation-delay: 4s;">💙</span>
+<span class="heart" style="left: 70%; animation-delay: 1s;">💙</span>
+<span class="heart" style="left: 90%; animation-delay: 3s;">💙</span>
+
+<div class="card">
+    <h1>Happy Teddy Day 💙</h1>
+
+    <div class="teddy">🧸💙</div>
+
+    <p>
+        To my sweetest teddy(Panda 🐼),<br>
+        Just like this teddy, I promise to always keep you safe,
+        loved, and wrapped in my arms forever.
+    </p>
+
+    <p>
+        You are my today, my tomorrow,<br>
+        and my forever Valentine 💙
+    </p>
+
+    <div class="love">
+        With all my love,<br>
+        Your Future Husband(If u ask me to...🧎🏽) 💍
+    </div>
+</div>
+
+</body>
+</html>
